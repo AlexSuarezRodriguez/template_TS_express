@@ -1,4 +1,4 @@
-# 🚀 Proyecto de Backend con Docker, Express y TypeScript
+# 🚀 Backend Project with Docker, Express, and TypeScript
 
 <div align="center">
 
@@ -9,15 +9,15 @@
 
 <p align="center">
   <a href="https://github.com/yourusername">
-    <img src="https://img.shields.io/badge/Desarrollado%20por-Alexander%20Suarez%20Rodriguez-blue?style=for-the-badge" alt="Desarrollador">
+    <img src="https://img.shields.io/badge/Developed%20by-Alexander%20Suarez%20Rodriguez-blue?style=for-the-badge" alt="Developer">
   </a>
 </p>
 
 </div>
 
-Este proyecto es un backend con un template base que utiliza tecnologías modernas como **Docker**, **Express**, **TypeScript**, y **Node.js**.
+This project is a backend with a base template that uses modern technologies such as **Docker**, **Express**, **TypeScript**, and **Node.js**.
 
-## 🛠️ Tecnologías Utilizadas
+## 🛠️ Technologies Used
 
 <div align="center">
   <table>
@@ -42,61 +42,60 @@ Este proyecto es un backend con un template base que utiliza tecnologías modern
   </table>
 </div>
 
-- 🐳 **Docker**: Facilita la creación y administración de contenedores
-- 🚂 **Express.js**: Framework web minimalista para Node.js
-- 📘 **TypeScript**: Superset de JavaScript con tipado estático
-- 💚 **Node.js**: Entorno de ejecución para JavaScript
-- 🔐 **dotenv**: Manejo seguro de variables de entorno
-- 🎯 **Docker Compose**: Orquestación de contenedores
-- 🌐 **API REST**: Estructura para gestión de mensajes
+- 🐳 **Docker**: Simplifies container creation and management
+- 🚂 **Express.js**: Minimalist web framework for Node.js
+- 📘 **TypeScript**: JavaScript superset with static typing
+- 💚 **Node.js**: JavaScript runtime environment
+- 🔐 **dotenv**: Secure environment variable management
+- 🎯 **Docker Compose**: Container orchestration
+- 🌐 **REST API**: Structure for message management
 
-## 🚀 Configuración del Entorno
+## 🚀 Environment Setup
 
-### 1. Clonar el Repositorio
+### 1. Clone the Repository
 
 ```bash
 git clone <Host of Project GITLAB or GITHUB>
 cd <NAME_project>
 ```
 
-### 2. Crear Archivo `.env`
+### 2. Create `.env` File
 
-Crea un archivo `.env` en la raíz del proyecto:
+Create a `.env` file in the project root:
 
 ```plaintext
 PORT=3005
 ```
 
-### 3. Configurar Docker
+### 3. Configure Docker
 
-Verifica la instalación de Docker:
+Verify Docker installation:
 
 ```bash
 docker -v
 docker-compose -v
 ```
 
-### 4. Construir e Iniciar Contenedores
+### 4. Build and Start Containers
 
 ```bash
-# Iniciar contenedores
+# Start containers
 docker-compose up --build
 
-# Detener contenedores
+# Stop containers
 docker-compose down
 
-# Para desarrollo local (recomendado)
-# 1. Acceder al contenedor
-docker exec -it <nombre_del_contenedor> bash
+# For local development (recommended)
+# 1. Access the container
+docker exec -it <container_name> bash
 
-# 2. Iniciar en modo desarrollo con hot-reload
+# 2. Start in development mode with hot-reload
 pnpm dev
 ```
 
-> 💡 **Nota**: Para desarrollo local, se recomienda acceder al contenedor y ejecutar la aplicación en modo desarrollo. Esto permite aprovechar características como hot-reload y mejores mensajes de debug.
+> 💡 **Note**: For local development, it is recommended to access the container and run the application in development mode. This enables features like hot-reload and better debug messages.
 
-
-## 📁 Estructura del Proyecto
+## 📁 Project Structure
 
 ```
 /app
@@ -108,8 +107,8 @@ pnpm dev
 │   ├── constants
 │   ├── routes
 │   └── types
-│   ├── app.ts              # Configuración principal
-│   ├── index.ts            # Punto de entrada
+│   ├── app.ts              # Main configuration
+│   ├── index.ts            # Entry point
 ├── Dockerfile
 ├── docker-compose.yml
 ├── .env.example
@@ -117,15 +116,15 @@ pnpm dev
 └── tsconfig.json
 ```
 
-## 🤝 Contribuciones
+## 🤝 Contributions
 
-¿Quieres contribuir? ¡Excelente! 
-- 🐛 Abre un issue para reportar bugs
-- 💡 Propón nuevas funcionalidades
-- 🔀 Crea un pull request
+Want to contribute? Awesome!
+- 🐛 Open an issue to report bugs
+- 💡 Suggest new features
+- 🔀 Create a pull request
 
-## 📄 Licencia
+## 📄 License
 
-Este proyecto está bajo la Licencia MIT. Consulta el archivo `LICENSE` para más detalles.
+This project is licensed under the MIT License. See the `LICENSE` file for more details.
 
 ---
