@@ -1,0 +1,15 @@
+import { Request, Response, NextFunction } from 'express';
+
+export const corsMiddleware = (req: Request, res: Response, next: NextFunction): void => {
+  res.header('Access-Control-Allow-Origin', '*');
+  res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS, PATCH');
+  res.header('Access-Control-Allow-Headers', 'Origin, X-Requested-With, Content-Type, Accept, Authorization');
+
+  // Si la petición es preflight (OPTIONS), responde de inmediato
+  if (req.method === 'OPTIONS') {
+    res.sendStatus(204);
+    return;
+  }
+
+  next();
+};

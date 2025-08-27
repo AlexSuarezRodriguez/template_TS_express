@@ -1,0 +1,13 @@
+node_modules
+dist
+build
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
+pnpm-workspace.yaml
+.eslintcache
+.env
+.env.example
+yarn-error.log
+yarn-debug.log
+yarn-debug.log*
